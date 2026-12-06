@@ -2,7 +2,9 @@
 
 I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I study FUS, a protein linked to amyotrophic lateral sclerosis (ALS). In our [preprint](https://doi.org/10.1101/2025.07.03.659157), we show how FUS can stay assembled after a DNA repair signal fades.
 
-I also host a science podcast and [organize biotech forums](https://hongruiliu.org/#forum). At SAPA-DC, I asked five panelists which experiment they would fund first. I led [BrightCheck](https://hongruiliu.org/about.html#pitch), a three-person student venture project. Talking to potential users made us rethink a simple question. Would it help more to see dental plaque before brushing or after?
+I coordinated the day-to-day research across microscopy, biochemistry and simulation. As figures changed, I kept [four years of measurements tied to the plots](https://hongruiliu.org/about.html#research-team) so collaborators could retrace each result.
+
+I host a science podcast, [organize biotech forums](https://hongruiliu.org/about.html#organizing) and volunteer on a graduate consulting team. I also led [BrightCheck](https://hongruiliu.org/about.html#pitch), a three-person student project. Talking to parents and dentists made us rethink a simple question. Would it help more to see dental plaque before brushing or after?
 
 [Personal website](https://hongruiliu.org/) &emsp; [Awards](https://hongruiliu.org/about.html#awards) &emsp; [Research](https://hongruiliu.org/research.html) &emsp; [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) &emsp; [中文主页](https://hongruiliu.org/index-zh.html)
 

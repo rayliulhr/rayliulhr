@@ -1,21 +1,36 @@
 # Hongrui Liu | 刘泓睿
 
-I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I develop assays to study protein assembly. My [first-author preprint](https://doi.org/10.1101/2025.07.03.659157) asks why FUS can stay assembled after the signal that brought it together disappears.
+I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I develop assays to study how proteins assemble. My [first-author preprint](https://doi.org/10.1101/2025.07.03.659157) asks why the protein FUS can stay assembled long after the signal that brought it together has faded.
 
 [Personal website](https://rayliulhr.github.io/) · [Research](https://rayliulhr.github.io/research.html) · [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) · [中文主页](https://rayliulhr.github.io/index-zh.html)
 
-## Selected projects
+## What could we predict on day 84?
 
-| Question | Code and evidence |
-| --- | --- |
-| How much does noise change a binding rate estimate? | [BLI Kinetics Signal Processing](https://github.com/rayliulhr/bli-kinetics-signal-processing) compares fits on simulated sensorgrams. |
-| Which genes change in motor neurons carrying a FUS variant? | [Motor Neuron RNA-seq](https://github.com/rayliulhr/fus-als-motoneuron-rnaseq) reanalyzes the public GSE94888 dataset. |
-| Can a proteomics analysis recover known abundance changes? | [Label-Free Proteomics](https://github.com/rayliulhr/lfq-proteomics-pipeline) uses a public benchmark. |
-| What information was available when a clinical prediction was made? | [Oncology Trial Model Evaluation](https://github.com/rayliulhr/clinical-trial-model-evaluation) documents my evaluation decisions and includes fictional patient timelines. |
-| How do you plot a measurement that spans several positions? | [Signed Effects by Position](https://github.com/rayliulhr/site-effect-plot) keeps the full interval visible in an SVG plot. |
+I led the evaluation of a risk model in a collaborative oncology project. Some records told us when a patient had a scan but left it unclear when the cancer had progressed. I set those cases aside for clinical review and turned to a question we could answer with survival follow-up.
 
-[Try an interactive chromatography example and browse more projects](https://rayliulhr.github.io/code.html). Some projects use AI-assisted implementation. Each repository describes the example data and what was tested.
+Among patients alive on day 84, could earlier blood tests help predict death by day 168? I defined who qualified, which results were available in time and what the model had to beat. We kept patients with missing lab results in the comparison and examined their prediction errors separately.
+
+[Clinical case study](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/PROJECT.md) · [My role and the team's work](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/CONTRIBUTIONS.md)
+
+## How big is a protein droplet?
+
+[Try measuring the same droplets yourself](https://rayliulhr.github.io/code.html#microscopy). Change the background filter or how round an object has to be to count as a droplet. Watch which outlines disappear.
+
+In one public image of spider silk protein droplets from Tunn and colleagues, the median diameter ranged from 1.77 to 4.45 µm across 18 settings. The Otsu thresholding method stayed the same throughout. Much of the difference came from which tiny objects counted.
+
+[Image analysis code](https://github.com/rayliulhr/condensate-image-quant/tree/a59316bb6519641362cb80bdbd81207802ed575c) · [Measurements](https://github.com/rayliulhr/condensate-image-quant/blob/a59316bb6519641362cb80bdbd81207802ed575c/results/real_data/sensitivity_spread.csv) · [Original images](https://doi.org/10.5281/zenodo.8337749)
+
+## More analyses
+
+- [Clinical SQL](https://github.com/rayliulhr/clinical-sql-landmark-checks). Was the result available, or had the blood just been drawn? In the public MIMIC-IV demo, the analysis selected the latest sample for each test and admission by hour 48. Of 948 samples, 47 still had no recorded result then.
+- [Label-Free Proteomics](https://github.com/rayliulhr/lfq-proteomics-pipeline/blob/main/docs/benchmark.md). In a public benchmark, requiring at least a twofold change reduced the number of background proteins flagged from 94 to 21. Both analyses detected 45 of the 46 spike-in proteins tested.
+- [Binding Kinetics](https://github.com/rayliulhr/bli-kinetics-signal-processing). In a low-signal simulation, smoothing the curves helped estimate the association rate from their slopes. The error in the affinity estimate from a global fit barely changed.
+- [FUS Motor Neuron RNA-seq](https://github.com/rayliulhr/fus-als-motoneuron-rnaseq). In six public samples, 236 genes met the 5% false discovery rate cutoff for differential expression between mutant and control neurons. Of these, 204 still met the cutoff when the analysis ignored which experiment each sample came from.
+
+I use AI tools to help write code, tests and documentation. The repositories describe the data and checks behind each example.
 
 ## Behind the microphone
 
-I host and edit [Hidden Stories at the Bench](https://rayliulhr.github.io/stories.html). Working with translated captions led to [Subtitle Check](https://github.com/rayliulhr/subtitle-check), a small offline tool that catches timing changes between two subtitle files.
+I host and edit [Hidden Stories at the Bench](https://rayliulhr.github.io/stories.html). I like asking scientists about the moment an unexpected result changed their plans. Editing translated captions also gave me a practical problem. How could I spot a subtitle that had slipped by a quarter of a second? [Subtitle Check](https://github.com/rayliulhr/subtitle-check) compares the timing of every line.
+
+I welcome conversations about protein science, assay development and quantitative biology. You can reach me at [rayliulhr@gmail.com](mailto:rayliulhr@gmail.com).

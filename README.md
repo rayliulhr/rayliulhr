@@ -1,8 +1,24 @@
 # Hongrui Liu | 刘泓睿
 
-I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I develop assays to study how proteins assemble. My [first-author preprint](https://doi.org/10.1101/2025.07.03.659157) asks why the protein FUS can stay assembled long after the signal that brought it together has faded.
+I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I study how proteins assemble and why some assemblies persist. This matters to me because proteins such as FUS can accumulate in neurons in amyotrophic lateral sclerosis (ALS). My [first-author preprint](https://doi.org/10.1101/2025.07.03.659157) asks why the protein FUS can stay assembled long after the signal that brought it together has faded.
 
 [Personal website](https://hongruiliu.org/) · [Research](https://hongruiliu.org/research.html) · [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) · [中文主页](https://hongruiliu.org/index-zh.html)
+
+## How much of FUS can we see?
+
+[Explore three RNA-bound structures](https://hongruiliu.org/research.html#structures). The FUS image shows 131 of its 526 amino acid positions. Pooling 23 experimental structures brings that to 304. Of those, 182 score below 70 in the full-length AlphaFold model. Experimental coverage and confidence in a local prediction answer different questions.
+
+One question I want to pursue is when a predicted structure helps us infer what a protein does. For two similar enzymes, for example, can structure tell us more than sequence alone about which molecules each will modify?
+
+[Structure atlas, code and data](https://github.com/rayliulhr/fus-structure-atlas) · [Rendering the molecules](https://github.com/rayliulhr/fus-structure-atlas/tree/main/illustrations) · [My review on condensates and disease](https://doi.org/10.1016/j.tibs.2024.12.013)
+
+## When can people see ALS trial results?
+
+Among 105 interventional studies listing ALS that finished in 2019 through 2023, 28 had results on ClinicalTrials.gov by two years after completion. By December 4, 2026, the count was 39. A study may also have reported results elsewhere.
+
+[Registry analysis](https://github.com/rayliulhr/als-trial-evidence) · [Which studies counted](https://github.com/rayliulhr/als-trial-evidence/blob/main/results/classification.csv)
+
+The structure atlas and the registry project are independent analyses of public data. I used AI assistance for the code, analysis, checks and writing.
 
 ## What could we predict on day 84?
 

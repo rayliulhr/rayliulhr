@@ -2,7 +2,7 @@
 
 I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I develop assays to study how proteins assemble. My [first-author preprint](https://doi.org/10.1101/2025.07.03.659157) asks why the protein FUS can stay assembled long after the signal that brought it together has faded.
 
-[Personal website](https://rayliulhr.github.io/) · [Research](https://rayliulhr.github.io/research.html) · [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) · [中文主页](https://rayliulhr.github.io/index-zh.html)
+[Personal website](https://hongruiliu.org/) · [Research](https://hongruiliu.org/research.html) · [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) · [中文主页](https://hongruiliu.org/index-zh.html)
 
 ## What could we predict on day 84?
 
@@ -14,7 +14,7 @@ Among patients alive on day 84, could earlier blood tests help predict death by 
 
 ## How big is a protein droplet?
 
-[Try measuring the same droplets yourself](https://rayliulhr.github.io/code.html#microscopy). Change the background filter or how round an object has to be to count as a droplet. Watch which outlines disappear.
+[Try measuring the same droplets yourself](https://hongruiliu.org/code.html#microscopy). Change the background filter or how round an object has to be to count as a droplet. Watch which outlines disappear.
 
 In one public image of spider silk protein droplets from Tunn and colleagues, the median diameter ranged from 1.77 to 4.45 µm across 18 settings. The Otsu thresholding method stayed the same throughout. Much of the difference came from which tiny objects counted.
 
@@ -22,15 +22,19 @@ In one public image of spider silk protein droplets from Tunn and colleagues, th
 
 ## More analyses
 
-- [Clinical SQL](https://github.com/rayliulhr/clinical-sql-landmark-checks). Was the result available, or had the blood just been drawn? In the public MIMIC-IV demo, the analysis selected the latest sample for each test and admission by hour 48. Of 948 samples, 47 still had no recorded result then.
+- [Clinical SQL](https://github.com/rayliulhr/clinical-sql-landmark-checks). Was the result available, or had the blood just been drawn? In the public MIMIC-IV demo, the analysis selected the latest sample for each test and admission by hour 48. For 47 of 948 admission and test pairs, the latest sample still had no recorded result at that point.
 - [Label-Free Proteomics](https://github.com/rayliulhr/lfq-proteomics-pipeline/blob/main/docs/benchmark.md). In a public benchmark, requiring at least a twofold change reduced the number of background proteins flagged from 94 to 21. Both analyses detected 45 of the 46 spike-in proteins tested.
 - [Binding Kinetics](https://github.com/rayliulhr/bli-kinetics-signal-processing). In a low-signal simulation, smoothing the curves helped estimate the association rate from their slopes. The error in the affinity estimate from a global fit barely changed.
 - [FUS Motor Neuron RNA-seq](https://github.com/rayliulhr/fus-als-motoneuron-rnaseq). In six public samples, 236 genes met the 5% false discovery rate cutoff for differential expression between mutant and control neurons. Of these, 204 still met the cutoff when the analysis ignored which experiment each sample came from.
 
-I use AI tools to help write code, tests and documentation. The repositories describe the data and checks behind each example.
+## How I work with AI
+
+I use AI to help turn a question into a test I can run again. In clinical data, that might mean checking when a lab result became available. In a bilingual podcast, it might mean spotting one subtitle that ends late. [Try the timing example](https://hongruiliu.org/ai.html#timing) or [browse my scientific software](https://hongruiliu.org/code.html).
 
 ## Behind the microphone
 
-I host and edit [Hidden Stories at the Bench](https://rayliulhr.github.io/stories.html). I like asking scientists about the moment an unexpected result changed their plans. Editing translated captions also gave me a practical problem. How could I spot a subtitle that had slipped by a quarter of a second? [Subtitle Check](https://github.com/rayliulhr/subtitle-check) compares the timing of every line.
+I host and edit [Hidden Stories at the Bench](https://hongruiliu.org/stories.html). I like asking scientists about the moment an unexpected result changed their plans. Editing translated captions also gave me a practical problem. How could I spot a subtitle that had slipped by a quarter of a second? [Subtitle Check](https://github.com/rayliulhr/subtitle-check) compares the timing of every line.
+
+I also write [short notes about moving from academic research into industry](https://hongruiliu.org/notes.html).
 
 I welcome conversations about protein science, assay development and quantitative biology. You can reach me at [rayliulhr@gmail.com](mailto:rayliulhr@gmail.com).

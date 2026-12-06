@@ -49,7 +49,11 @@ In one public image of spider silk protein droplets from Tunn and colleagues, th
 
 ## How I work with AI
 
-I use AI to help turn a question into a test I can run again. In clinical data, that might mean checking when a lab result became available. In a bilingual podcast, it might mean spotting one subtitle that ends late. [Try the timing example](https://hongruiliu.org/ai.html#timing) or [browse my scientific software](https://hongruiliu.org/code.html).
+In [two drawings of the same fictional patient timeline](https://hongruiliu.org/ai.html#day10), the first AI draft puts a lab value next to the blood draw. The revised drawing shows it on the day the result became available. That small change makes it possible to see what a model could actually know at prediction time. [Try the timing example](https://hongruiliu.org/ai.html#timing) or [browse my scientific software](https://hongruiliu.org/code.html).
+
+## Decisions outside the lab
+
+At our [BrightCheck pitch](https://hongruiliu.org/about.html#pitch), someone asked whether the product might teach people where to brush so well that they would only buy it once. That is the kind of question I like to bring into a room. When I [moderated a clinical AI panel](https://hongruiliu.org/ai.html#health), I asked whether the evidence that persuaded a clinician would also persuade a buyer.
 
 ## Behind the microphone
 

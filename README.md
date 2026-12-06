@@ -1,64 +1,60 @@
-# Hongrui Liu | 刘泓睿
+# Hongrui Liu 刘泓睿
 
-I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I study FUS, a protein linked to amyotrophic lateral sclerosis (ALS). In our [preprint](https://doi.org/10.1101/2025.07.03.659157), we show how FUS can stay assembled after a DNA repair signal fades.
+I study how proteins assemble at sites of DNA damage and why those assemblies can persist. I'm a biomedical sciences PhD candidate at Johns Hopkins and earned my bachelor's degree at Tsinghua University.
 
-I coordinated the day-to-day research across microscopy, biochemistry and simulation. As figures changed, I kept [four years of measurements tied to the plots](https://hongruiliu.org/about.html#research-team) so collaborators could retrace each result.
+In Anthony Leung's lab, I coordinated microscopy, biochemistry and simulation for our [study of FUS](https://doi.org/10.1101/2025.07.03.659157), a protein linked to ALS. One habit from the lab runs through my code. I like to change one assumption and see which conclusions hold up.
 
-I host a science podcast, [organize biotech forums](https://hongruiliu.org/about.html#organizing) and volunteer on a graduate consulting team. I also led [BrightCheck](https://hongruiliu.org/about.html#pitch), a three-person student project. Talking to parents and dentists made us rethink a simple question. Would it help more to see dental plaque before brushing or after?
+[Website](https://hongruiliu.org/) &emsp; [Research](https://hongruiliu.org/research.html) &emsp; [Awards](https://hongruiliu.org/about.html#awards) &emsp; [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) &emsp; [中文主页](https://hongruiliu.org/index-zh.html)
 
-[Personal website](https://hongruiliu.org/) &emsp; [Awards](https://hongruiliu.org/about.html#awards) &emsp; [Research](https://hongruiliu.org/research.html) &emsp; [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) &emsp; [中文主页](https://hongruiliu.org/index-zh.html)
+## Protein structure
 
-## How much of FUS can we see?
+<a href="https://hongruiliu.org/ai.html#function"><img src="https://raw.githubusercontent.com/rayliulhr/rayliulhr.github.io/bf191953c1f637762cccb492b02306dae5b2510c/assets/fus-fold.webp" width="43%" alt="Ribbon view of FUS bound to RNA"></a> <a href="https://hongruiliu.org/ai.html#function"><img src="https://raw.githubusercontent.com/rayliulhr/rayliulhr.github.io/bf191953c1f637762cccb492b02306dae5b2510c/assets/fus-surface.webp" width="43%" alt="Surface view of the same FUS and RNA coordinates"></a>
 
-[Explore three RNA-bound structures](https://hongruiliu.org/research.html#structures). The FUS image shows 131 of its 526 amino acid positions. Pooling 23 experimental structures brings that to 304. Of those, 182 score below 70 in the full-length AlphaFold model. Experimental coverage and confidence in a local prediction answer different questions.
+[Rotate FUS and switch views](https://hongruiliu.org/ai.html#function). Both pictures show the same experimental model from [PDB 6SNJ](https://www.rcsb.org/structure/6SNJ).
 
-[Compare ribbon and surface views of FUS bound to RNA](https://hongruiliu.org/ai.html#function). I want to know when structure helps predict function. For two similar enzymes, for example, can structure tell us more than sequence alone about which molecules each will modify?
+How much of FUS can we see? The most complete single chain in the atlas covers 131 of 526 positions. Pooling 23 experimental entries brings the total to 304. Of those, 182 score below 70 for local confidence in the full-length AlphaFold model. A structure of a bound fragment gives us information that is easy to miss in a single prediction.
 
-[Structure atlas, code and data](https://github.com/rayliulhr/fus-structure-atlas) &emsp; [Rendering the molecules](https://github.com/rayliulhr/fus-structure-atlas/tree/main/illustrations) &emsp; [My review on condensates and disease](https://doi.org/10.1016/j.tibs.2024.12.013)
+[Structure atlas and Python analysis](https://github.com/rayliulhr/fus-structure-atlas) &emsp; [PyMOL renderings](https://github.com/rayliulhr/fus-structure-atlas/tree/main/illustrations) &emsp; [Explore three complexes](https://hongruiliu.org/research.html#structures)
 
-## When can people see ALS trial results?
+## What counts as a droplet?
 
-Among 105 interventional studies listing ALS that finished in 2019 through 2023, 28 had results on ClinicalTrials.gov by two years after completion. By December 4, 2026, the count was 39. A study may also have reported results elsewhere.
+<a href="https://hongruiliu.org/code.html#microscopy"><img src="https://raw.githubusercontent.com/rayliulhr/condensate-image-quant/9c7c7f74f5ff6cec97bae117d8abd62707600de3/results/real_data/overlay_CBM_ADF3_CBM.png" width="490" alt="Segmentation outlines on a public image of spider silk protein droplets"></a>
 
-[Registry analysis](https://github.com/rayliulhr/als-trial-evidence) &emsp; [Which studies counted](https://github.com/rayliulhr/als-trial-evidence/blob/main/results/classification.csv)
+[Change the settings on this image](https://hongruiliu.org/code.html#microscopy). The smallest droplets make a big difference. Across 18 segmentation settings, the median diameter ranged from 1.77 to 4.45 µm. The volume-weighted mean was much steadier, ranging from 9.52 to 9.80 µm.
 
-The structure atlas and the registry project are independent analyses of public data. I used AI assistance for the code, analysis, checks and writing.
+[Python code](https://github.com/rayliulhr/condensate-image-quant) and [measurements](https://github.com/rayliulhr/condensate-image-quant/blob/main/results/real_data/sensitivity_spread.csv). Image by [Tunn and colleagues](https://doi.org/10.5281/zenodo.8337749), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with outlines and a histogram added.
 
-## What could we predict on day 84?
+## Clinical AI and trial evidence
 
-I led the evaluation of a risk model in a collaborative oncology project. Some records told us when a patient had a scan but left it unclear when the cancer had progressed. I set those cases aside for clinical review and turned to a question we could answer with survival follow-up.
+I led a model evaluation in a collaborative oncology project. In one dataset, a scan date could be mistaken for the date a cancer progressed. I set those cases aside for clinical review. In a separate pancreatic cancer analysis, I defined a prediction that we could check against follow-up. For patients alive on day 84, how well could earlier measurements predict death by day 168?
 
-Among patients alive on day 84, could earlier blood tests help predict death by day 168? I defined who qualified, which results were available in time and what the model had to beat. We kept patients with missing lab results in the comparison and examined their prediction errors separately.
+[Evaluation decisions](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/PROJECT.md) &emsp; [Team contributions](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/CONTRIBUTIONS.md) &emsp; [Try the timing example](https://hongruiliu.org/ai.html#timing)
 
-[Clinical case study](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/PROJECT.md) &emsp; [My role and the team's work](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/CONTRIBUTIONS.md)
+- [Clinical SQL](https://github.com/rayliulhr/clinical-sql-landmark-checks). A blood draw and a result can fall on opposite sides of a prediction deadline. In the public MIMIC-IV demo, 47 of 948 latest samples drawn by hour 48 had results stored later.
+- [ALS trial reporting](https://github.com/rayliulhr/als-trial-evidence). Among 105 studies listing ALS that finished in 2019 through 2023, 28 posted results on ClinicalTrials.gov within two years. By December 4, 2026, 39 had posted.
+- [Cancer survival analysis](https://github.com/rayliulhr/igsf8-public-reanalysis). Extending an IGSF8 analysis from six highlighted cohorts to all 17 showed how much the finding depended on cohort selection.
 
-## How big is a protein droplet?
+## What changed the result?
 
-[Try measuring the same droplets yourself](https://hongruiliu.org/code.html#microscopy). Change the background filter or how round an object has to be to count as a droplet. Watch which outlines disappear.
+In a [public proteomics benchmark](https://github.com/rayliulhr/lfq-proteomics-pipeline/blob/main/docs/benchmark.md), adding a twofold cutoff reduced the number of background proteins flagged from 94 to 21. Both analyses detected 45 of 46 spike-ins. In a [low-signal binding simulation](https://github.com/rayliulhr/bli-kinetics-signal-processing), smoothing helped recover the association rate from the slope, while the global affinity estimate barely changed.
 
-In one public image of spider silk protein droplets from Tunn and colleagues, the median diameter ranged from 1.77 to 4.45 µm across 18 settings. The Otsu thresholding method stayed the same throughout. Much of the difference came from which tiny objects counted.
+### Explore the code
 
-[Image analysis code](https://github.com/rayliulhr/condensate-image-quant/tree/a59316bb6519641362cb80bdbd81207802ed575c) &emsp; [Measurements](https://github.com/rayliulhr/condensate-image-quant/blob/a59316bb6519641362cb80bdbd81207802ed575c/results/real_data/sensitivity_spread.csv) &emsp; [Original images](https://doi.org/10.5281/zenodo.8337749)
+| Question | Projects |
+| --- | --- |
+| Which signals survive a change in analysis? | [Motor neuron RNA-seq](https://github.com/rayliulhr/fus-als-motoneuron-rnaseq), [Proteomics benchmark](https://github.com/rayliulhr/lfq-proteomics-pipeline/blob/main/docs/benchmark.md), [Survival statistics](https://github.com/rayliulhr/pbc-clinical-trial-statistics) |
+| How well can a fit recover a known value? | [Binding kinetics](https://github.com/rayliulhr/bli-kinetics-signal-processing), [Calorimetry](https://github.com/rayliulhr/itc-binding-thermodynamics), [Thermal shifts](https://github.com/rayliulhr/dsf-thermal-shift-analysis), [Wolfram assay tools](https://github.com/rayliulhr/wolfram-binding-assay-kit) |
+| When do two populations look like one? | [Size exclusion](https://github.com/rayliulhr/sec-chromatogram-tools), [HPLC peaks](https://github.com/rayliulhr/hplc-peak-integration), [Mass photometry](https://github.com/rayliulhr/mass-photometry-analysis), [Light scattering](https://github.com/rayliulhr/dls-size-analysis) |
+| What does a model or plot tell us? | [Prediction confidence](https://github.com/rayliulhr/afdb-confidence-analysis), [Protein design benchmark](https://github.com/rayliulhr/protein-design-starter), [Position uncertainty](https://github.com/rayliulhr/site-effect-plot) |
 
-## More analyses
+These public analyses use open datasets, simulations and worked examples. I use AI tools for coding, analysis, testing and writing. The repositories include sources and checks so you can follow the calculations.
 
-- [Clinical SQL](https://github.com/rayliulhr/clinical-sql-landmark-checks). Was the result available, or had the blood just been drawn? In the public MIMIC-IV demo, the analysis selected the latest sample for each test and admission by hour 48. For 47 of 948 admission and test pairs, the latest sample still had no recorded result at that point.
-- [Label-Free Proteomics](https://github.com/rayliulhr/lfq-proteomics-pipeline/blob/main/docs/benchmark.md). In a public benchmark, requiring at least a twofold change reduced the number of background proteins flagged from 94 to 21. Both analyses detected 45 of the 46 spike-in proteins tested.
-- [Binding Kinetics](https://github.com/rayliulhr/bli-kinetics-signal-processing). In a low-signal simulation, smoothing the curves helped estimate the association rate from their slopes. The error in the affinity estimate from a global fit barely changed.
-- [FUS Motor Neuron RNA-seq](https://github.com/rayliulhr/fus-als-motoneuron-rnaseq). In six public samples, 236 genes met the 5% false discovery rate cutoff for differential expression between mutant and control neurons. Of these, 204 still met the cutoff when the analysis ignored which experiment each sample came from.
+## Outside the lab
 
-## How I work with AI
+<a href="https://hongruiliu.org/stories.html#moderating"><img src="https://raw.githubusercontent.com/rayliulhr/rayliulhr.github.io/bf191953c1f637762cccb492b02306dae5b2510c/assets/forum-dialogue.webp" width="490" alt="Moderating a discussion at the SAPA-DC symposium"></a>
 
-In [two drawings of the same fictional patient timeline](https://hongruiliu.org/ai.html#day10), the first AI draft puts a lab value next to the blood draw. The revised drawing shows it on the day the result became available. That small change makes it possible to see what a model could actually know at prediction time. [Try the timing example](https://hongruiliu.org/ai.html#timing) or [browse my scientific software](https://hongruiliu.org/code.html).
+I [organize biotech forums](https://hongruiliu.org/about.html#organizing) and [moderate conversations about clinical AI](https://hongruiliu.org/ai.html#health). Leading [BrightCheck](https://hongruiliu.org/about.html#pitch), a student venture, taught me how a simple change in when families use a product can change its value.
 
-## Decisions outside the lab
+I also host and edit [Hidden Stories at the Bench](https://hongruiliu.org/stories.html). One small [Python tool](https://github.com/rayliulhr/subtitle-check) grew out of that work. It catches translated captions that slip out of sync. I write about [what I've learned from people's career choices](https://hongruiliu.org/notes.html).
 
-At our [BrightCheck pitch](https://hongruiliu.org/about.html#pitch), someone asked whether the product might teach people where to brush so well that they would only buy it once. That is the kind of question I like to bring into a room. When I [moderated a clinical AI panel](https://hongruiliu.org/ai.html#health), I asked whether the evidence that persuaded a clinician would also persuade a buyer.
-
-## Behind the microphone
-
-I host and edit [Hidden Stories at the Bench](https://hongruiliu.org/stories.html). I like asking scientists about the moment an unexpected result changed their plans.
-
-In [four short stories about exploring different career paths](https://hongruiliu.org/notes.html), I share choices people described to me and what I learned from them. I leave out names and identifying details.
-
-I welcome conversations about protein science, assay development and quantitative biology. Get in touch if you have a story for the podcast or a panel in mind. You can reach me at [rayliulhr@gmail.com](mailto:rayliulhr@gmail.com).
+[Get in touch](mailto:rayliulhr@gmail.com)

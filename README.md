@@ -2,6 +2,8 @@
 
 I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I study how proteins assemble and why some assemblies persist. This matters to me because proteins such as FUS can accumulate in neurons in amyotrophic lateral sclerosis (ALS). My [first-author preprint](https://doi.org/10.1101/2025.07.03.659157) asks why the protein FUS can stay assembled long after the signal that brought it together has faded.
 
+I also host a science podcast and [organize biotech forums](https://hongruiliu.org/#forum). At SAPA-DC, I asked five panelists which experiment they would fund first. I also led [BrightCheck](https://hongruiliu.org/about.html#pitch), a three-person student venture project. Talking to potential users made us rethink a simple question. Would it help more to see dental plaque before brushing or after?
+
 [Personal website](https://hongruiliu.org/) · [Research](https://hongruiliu.org/research.html) · [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) · [中文主页](https://hongruiliu.org/index-zh.html)
 
 ## How much of FUS can we see?
@@ -53,4 +55,4 @@ I host and edit [Hidden Stories at the Bench](https://hongruiliu.org/stories.htm
 
 I also write [short notes about moving from academic research into industry](https://hongruiliu.org/notes.html).
 
-I welcome conversations about protein science, assay development and quantitative biology. You can reach me at [rayliulhr@gmail.com](mailto:rayliulhr@gmail.com).
+I welcome conversations about protein science, assay development and quantitative biology. Get in touch if you have a story for the podcast or a panel in mind. You can reach me at [rayliulhr@gmail.com](mailto:rayliulhr@gmail.com).

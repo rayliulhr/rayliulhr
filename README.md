@@ -1,24 +1,24 @@
 # Hongrui Liu | 刘泓睿
 
-I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I study how proteins assemble and why some assemblies persist. This matters to me because proteins such as FUS can accumulate in neurons in amyotrophic lateral sclerosis (ALS). My [first-author preprint](https://doi.org/10.1101/2025.07.03.659157) asks why the protein FUS can stay assembled long after the signal that brought it together has faded.
+I'm a biomedical sciences PhD candidate in Anthony Leung's lab at Johns Hopkins. I study FUS, a protein linked to amyotrophic lateral sclerosis (ALS). In our [preprint](https://doi.org/10.1101/2025.07.03.659157), we show how FUS can stay assembled after a DNA repair signal fades.
 
-I also host a science podcast and [organize biotech forums](https://hongruiliu.org/#forum). At SAPA-DC, I asked five panelists which experiment they would fund first. I also led [BrightCheck](https://hongruiliu.org/about.html#pitch), a three-person student venture project. Talking to potential users made us rethink a simple question. Would it help more to see dental plaque before brushing or after?
+I also host a science podcast and [organize biotech forums](https://hongruiliu.org/#forum). At SAPA-DC, I asked five panelists which experiment they would fund first. I led [BrightCheck](https://hongruiliu.org/about.html#pitch), a three-person student venture project. Talking to potential users made us rethink a simple question. Would it help more to see dental plaque before brushing or after?
 
-[Personal website](https://hongruiliu.org/) · [Research](https://hongruiliu.org/research.html) · [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) · [中文主页](https://hongruiliu.org/index-zh.html)
+[Personal website](https://hongruiliu.org/) &emsp; [Awards](https://hongruiliu.org/about.html#awards) &emsp; [Research](https://hongruiliu.org/research.html) &emsp; [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) &emsp; [中文主页](https://hongruiliu.org/index-zh.html)
 
 ## How much of FUS can we see?
 
 [Explore three RNA-bound structures](https://hongruiliu.org/research.html#structures). The FUS image shows 131 of its 526 amino acid positions. Pooling 23 experimental structures brings that to 304. Of those, 182 score below 70 in the full-length AlphaFold model. Experimental coverage and confidence in a local prediction answer different questions.
 
-One question I want to pursue is when a predicted structure helps us infer what a protein does. For two similar enzymes, for example, can structure tell us more than sequence alone about which molecules each will modify?
+[Compare ribbon and surface views of FUS bound to RNA](https://hongruiliu.org/ai.html#function). I want to know when structure helps predict function. For two similar enzymes, for example, can structure tell us more than sequence alone about which molecules each will modify?
 
-[Structure atlas, code and data](https://github.com/rayliulhr/fus-structure-atlas) · [Rendering the molecules](https://github.com/rayliulhr/fus-structure-atlas/tree/main/illustrations) · [My review on condensates and disease](https://doi.org/10.1016/j.tibs.2024.12.013)
+[Structure atlas, code and data](https://github.com/rayliulhr/fus-structure-atlas) &emsp; [Rendering the molecules](https://github.com/rayliulhr/fus-structure-atlas/tree/main/illustrations) &emsp; [My review on condensates and disease](https://doi.org/10.1016/j.tibs.2024.12.013)
 
 ## When can people see ALS trial results?
 
 Among 105 interventional studies listing ALS that finished in 2019 through 2023, 28 had results on ClinicalTrials.gov by two years after completion. By December 4, 2026, the count was 39. A study may also have reported results elsewhere.
 
-[Registry analysis](https://github.com/rayliulhr/als-trial-evidence) · [Which studies counted](https://github.com/rayliulhr/als-trial-evidence/blob/main/results/classification.csv)
+[Registry analysis](https://github.com/rayliulhr/als-trial-evidence) &emsp; [Which studies counted](https://github.com/rayliulhr/als-trial-evidence/blob/main/results/classification.csv)
 
 The structure atlas and the registry project are independent analyses of public data. I used AI assistance for the code, analysis, checks and writing.
 
@@ -28,7 +28,7 @@ I led the evaluation of a risk model in a collaborative oncology project. Some r
 
 Among patients alive on day 84, could earlier blood tests help predict death by day 168? I defined who qualified, which results were available in time and what the model had to beat. We kept patients with missing lab results in the comparison and examined their prediction errors separately.
 
-[Clinical case study](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/PROJECT.md) · [My role and the team's work](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/CONTRIBUTIONS.md)
+[Clinical case study](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/PROJECT.md) &emsp; [My role and the team's work](https://github.com/rayliulhr/clinical-trial-model-evaluation/blob/main/docs/CONTRIBUTIONS.md)
 
 ## How big is a protein droplet?
 
@@ -36,7 +36,7 @@ Among patients alive on day 84, could earlier blood tests help predict death by 
 
 In one public image of spider silk protein droplets from Tunn and colleagues, the median diameter ranged from 1.77 to 4.45 µm across 18 settings. The Otsu thresholding method stayed the same throughout. Much of the difference came from which tiny objects counted.
 
-[Image analysis code](https://github.com/rayliulhr/condensate-image-quant/tree/a59316bb6519641362cb80bdbd81207802ed575c) · [Measurements](https://github.com/rayliulhr/condensate-image-quant/blob/a59316bb6519641362cb80bdbd81207802ed575c/results/real_data/sensitivity_spread.csv) · [Original images](https://doi.org/10.5281/zenodo.8337749)
+[Image analysis code](https://github.com/rayliulhr/condensate-image-quant/tree/a59316bb6519641362cb80bdbd81207802ed575c) &emsp; [Measurements](https://github.com/rayliulhr/condensate-image-quant/blob/a59316bb6519641362cb80bdbd81207802ed575c/results/real_data/sensitivity_spread.csv) &emsp; [Original images](https://doi.org/10.5281/zenodo.8337749)
 
 ## More analyses
 
@@ -51,8 +51,8 @@ I use AI to help turn a question into a test I can run again. In clinical data, 
 
 ## Behind the microphone
 
-I host and edit [Hidden Stories at the Bench](https://hongruiliu.org/stories.html). I like asking scientists about the moment an unexpected result changed their plans. Editing translated captions also gave me a practical problem. How could I spot a subtitle that had slipped by a quarter of a second? [Subtitle Check](https://github.com/rayliulhr/subtitle-check) compares the timing of every line.
+I host and edit [Hidden Stories at the Bench](https://hongruiliu.org/stories.html). I like asking scientists about the moment an unexpected result changed their plans.
 
-I also write [short notes about moving from academic research into industry](https://hongruiliu.org/notes.html).
+In [four short stories about exploring different career paths](https://hongruiliu.org/notes.html), I share choices people described to me and what I learned from them. I leave out names and identifying details.
 
 I welcome conversations about protein science, assay development and quantitative biology. Get in touch if you have a story for the podcast or a panel in mind. You can reach me at [rayliulhr@gmail.com](mailto:rayliulhr@gmail.com).

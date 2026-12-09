@@ -6,6 +6,18 @@ In Anthony Leung's lab, I coordinated microscopy, biochemistry and simulation fo
 
 [Website](https://hongruiliu.org/) &emsp; [Research](https://hongruiliu.org/research.html) &emsp; [Awards](https://hongruiliu.org/about.html#awards) &emsp; [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) &emsp; [中文主页](https://hongruiliu.org/index-zh.html)
 
+## Research and publications
+
+- **First author.** [Transient Poly(ADP-ribose) Primes Sustained FUS Condensation via a Bipartite Mechanism](https://doi.org/10.1101/2025.07.03.659157). Under review at *Nature Communications*.
+- **First author, invited review.** [PARPs and ADP-ribosylation-mediated biomolecular condensates: determinants, dynamics, and disease implications](https://doi.org/10.1016/j.tibs.2024.12.013). *Trends in Biochemical Sciences*, 2025.
+- **Co-first author.** [Compartmentalization-aided interaction screening reveals extensive high-order complexes within the SARS-CoV-2 proteome](https://doi.org/10.1016/j.celrep.2021.109482). *Cell Reports*, 2021.
+- **Coauthor.** [Evidence for improved DNA repair in the long-lived bowhead whale](https://doi.org/10.1038/s41586-025-09694-5). *Nature*, 2025.
+- **Coauthor.** [Nuclear poly(A)-binding protein and nucleolin utilize their RNA recognition motifs to read PAR chains](https://doi.org/10.1093/nar/gkaf1090). *Nucleic Acids Research*, 2025.
+- **Coauthor.** [Interferon-induced PARP14-mediated ADP-ribosylation in p62 bodies requires the ubiquitin-proteasome system](https://doi.org/10.1038/s44318-025-00421-4). *The EMBO Journal*, 2025.
+- **Coauthor.** [Rapid regulations of metabolic reactions in *Escherichia coli* via light-responsive enzyme redistribution](https://doi.org/10.1002/biot.202200129). *Biotechnology Journal*, 2022.
+
+Six peer-reviewed publications in all, plus the first-author manuscript under review. [Google Scholar](https://scholar.google.com/citations?user=hQyCoBwAAAAJ&hl=en) &emsp; [ORCID](https://orcid.org/0000-0002-6274-5951)
+
 ## Protein structure
 
 <a href="https://hongruiliu.org/ai.html#function"><img src="https://raw.githubusercontent.com/rayliulhr/rayliulhr.github.io/bf191953c1f637762cccb492b02306dae5b2510c/assets/fus-fold.webp" width="43%" alt="Ribbon view of FUS bound to RNA"></a> <a href="https://hongruiliu.org/ai.html#function"><img src="https://raw.githubusercontent.com/rayliulhr/rayliulhr.github.io/bf191953c1f637762cccb492b02306dae5b2510c/assets/fus-surface.webp" width="43%" alt="Surface view of the same FUS and RNA coordinates"></a>
@@ -45,7 +57,7 @@ In a [public proteomics benchmark](https://github.com/rayliulhr/lfq-proteomics-p
 | Which signals survive a change in analysis? | [Motor neuron RNA-seq](https://github.com/rayliulhr/fus-als-motoneuron-rnaseq), [Proteomics benchmark](https://github.com/rayliulhr/lfq-proteomics-pipeline/blob/main/docs/benchmark.md), [Survival statistics](https://github.com/rayliulhr/pbc-clinical-trial-statistics) |
 | How well can a fit recover a known value? | [Binding kinetics](https://github.com/rayliulhr/bli-kinetics-signal-processing), [Calorimetry](https://github.com/rayliulhr/itc-binding-thermodynamics), [Thermal shifts](https://github.com/rayliulhr/dsf-thermal-shift-analysis), [Wolfram assay tools](https://github.com/rayliulhr/wolfram-binding-assay-kit) |
 | When do two populations look like one? | [Size exclusion](https://github.com/rayliulhr/sec-chromatogram-tools), [HPLC peaks](https://github.com/rayliulhr/hplc-peak-integration), [Mass photometry](https://github.com/rayliulhr/mass-photometry-analysis), [Light scattering](https://github.com/rayliulhr/dls-size-analysis) |
-| What does a model or plot tell us? | [Prediction confidence](https://github.com/rayliulhr/afdb-confidence-analysis), [Protein design benchmark](https://github.com/rayliulhr/protein-design-starter), [Position uncertainty](https://github.com/rayliulhr/site-effect-plot) |
+| What does a model or plot tell us? | [Prediction confidence](https://github.com/rayliulhr/afdb-confidence-analysis), [Disorder coverage audit](https://github.com/rayliulhr/disorder-coverage-audit), [Ensemble Sketch](https://github.com/rayliulhr/ensemble-sketch), [Protein design benchmark](https://github.com/rayliulhr/protein-design-starter), [Position uncertainty](https://github.com/rayliulhr/site-effect-plot) |
 
 These public analyses use open datasets, simulations and worked examples. I use AI tools for coding, analysis, testing and writing. The repositories include sources and checks so you can follow the calculations.
 

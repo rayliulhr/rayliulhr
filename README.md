@@ -2,7 +2,7 @@
 
 I study how proteins assemble at sites of DNA damage and why those assemblies can persist. I'm a biomedical sciences PhD candidate at Johns Hopkins and earned my bachelor's degree at Tsinghua University.
 
-In Anthony Leung's lab, I coordinated microscopy, biochemistry and simulation for our [study of FUS](https://doi.org/10.1101/2025.07.03.659157), a protein linked to ALS. One habit from the lab runs through my code. I like to change one assumption and see which conclusions hold up.
+In Anthony Leung's lab, I coordinated microscopy and biochemistry for our [study of FUS](https://doi.org/10.1101/2025.07.03.659157), a protein linked to ALS. One habit from the lab runs through my code. I like to change one assumption and see which conclusions hold up.
 
 [Website](https://hongruiliu.org/) &emsp; [Research](https://hongruiliu.org/research.html) &emsp; [Awards](https://hongruiliu.org/about.html#awards) &emsp; [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) &emsp; [中文主页](https://hongruiliu.org/index-zh.html)
 

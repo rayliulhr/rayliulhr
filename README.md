@@ -30,6 +30,10 @@ One predicted RNA base pair caught my attention. RNAfold pairs C101 with G106 in
 
 [Structure atlas and Python analysis](https://github.com/rayliulhr/fus-structure-atlas) &emsp; [PyMOL renderings](https://github.com/rayliulhr/fus-structure-atlas/tree/main/illustrations) &emsp; [Explore three complexes](https://hongruiliu.org/research.html#structures)
 
+## Does the same residue get the same prediction?
+
+In a [440-protein audit](https://github.com/rayliulhr/disorder-coverage-audit/tree/main/comparison), 60 sequences returned only 1,022 scores. I compared the same 128 positions per protein across four input lengths. With 256 residues of input, 42.1% of those positions scored above 0.5. With 1,022 residues, 3.3% did. [See the paired comparison](https://hongruiliu.org/ai.html#disorder-scores) · [DR-BERT](https://doi.org/10.1016/j.str.2024.04.010) on [Neurosnap Inc. (2022)](https://neurosnap.ai/)
+
 ## What counts as a droplet?
 
 <a href="https://hongruiliu.org/code.html#microscopy"><img src="https://raw.githubusercontent.com/rayliulhr/condensate-image-quant/9c7c7f74f5ff6cec97bae117d8abd62707600de3/results/real_data/overlay_CBM_ADF3_CBM.png" width="490" alt="Segmentation outlines on a public image of spider silk protein droplets"></a>

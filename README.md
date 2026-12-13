@@ -26,6 +26,8 @@ Six peer-reviewed publications in all, plus the first-author manuscript under re
 
 How much of FUS can we see? The most complete single chain in the atlas covers 131 of 526 positions. Pooling 23 experimental entries brings the total to 304. Of those, 182 score below 70 for local confidence in the full-length AlphaFold model. A structure of a bound fragment gives us information that is easy to miss in a single prediction.
 
+One predicted RNA base pair caught my attention. RNAfold pairs C101 with G106 in an isolated U1 fragment. In the FUS-bound NMR models, the two central nitrogen atoms are more than 20 Å apart. [Compare all 11 pairs and explore three proteins](https://hongruiliu.org/ai.html#prediction-context) · [Analysis, data and tests](https://github.com/rayliulhr/fus-structure-atlas/tree/main/prediction-context) · [RNAfold on Neurosnap](https://neurosnap.ai/service/RNAfold%20%7C%20ViennaRNA)
+
 [Structure atlas and Python analysis](https://github.com/rayliulhr/fus-structure-atlas) &emsp; [PyMOL renderings](https://github.com/rayliulhr/fus-structure-atlas/tree/main/illustrations) &emsp; [Explore three complexes](https://hongruiliu.org/research.html#structures)
 
 ## What counts as a droplet?

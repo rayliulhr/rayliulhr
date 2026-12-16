@@ -16,6 +16,8 @@ What if I could inspect only 20 hits? Two searches each recovered two examples, 
 
 I also look at how [input length](https://github.com/rayliulhr/disorder-coverage-audit/tree/main/comparison), [confidence cutoffs](https://github.com/rayliulhr/fus-structure-atlas) and [the choice of representative structures](https://github.com/rayliulhr/ensemble-sketch) affect what we see.
 
+How much can the size of a binding pocket tell us? In [756 published protein and lipid records](https://github.com/rayliulhr/rayliulhr.github.io/tree/main/projects/pocket-volume-audit), 92.6% passed a size check. Shuffling lipid volumes within each screen still gave 91.3% on average. Giving each protein equal weight changed the picture.
+
 ## Research and publications
 
 - **First author.** [Transient Poly(ADP-ribose) Primes Sustained FUS Condensation via a Bipartite Mechanism](https://doi.org/10.1101/2025.07.03.659157). Under review at *Nature Communications*.

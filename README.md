@@ -6,6 +6,16 @@ In Anthony Leung's lab, I coordinated microscopy and biochemistry for our [study
 
 [Website](https://hongruiliu.org/) &emsp; [Research](https://hongruiliu.org/research.html) &emsp; [Awards](https://hongruiliu.org/about.html#awards) &emsp; [LinkedIn](https://www.linkedin.com/in/hiddenstoriesatthebench/) &emsp; [中文主页](https://hongruiliu.org/index-zh.html)
 
+## How much does the starting structure matter?
+
+I proposed two alternative starting structures for a search across **110,382 plant protein models**. The three proteins tested in a [published study](https://doi.org/10.15302/vita.2026.10.0078) gave me a way to check the results. In an AI-assisted Foldseek comparison, the longest list missed all three. A slightly shorter list found them all.
+
+What if I could inspect only 20 hits? Two searches each recovered two examples, but only one of those examples appeared in both sets. That's why I check which examples a search recovers alongside the total count.
+
+[Compare the three searches](https://hongruiliu.org/code.html#structure-search) · [Summary data and Python check](https://github.com/rayliulhr/rayliulhr.github.io/tree/main/projects/structure-search) · [中文互动图](https://hongruiliu.org/code-zh.html#structure-search)
+
+I also look at how [input length](https://github.com/rayliulhr/disorder-coverage-audit/tree/main/comparison), [confidence cutoffs](https://github.com/rayliulhr/fus-structure-atlas) and [the choice of representative structures](https://github.com/rayliulhr/ensemble-sketch) affect what we see.
+
 ## Research and publications
 
 - **First author.** [Transient Poly(ADP-ribose) Primes Sustained FUS Condensation via a Bipartite Mechanism](https://doi.org/10.1101/2025.07.03.659157). Under review at *Nature Communications*.
